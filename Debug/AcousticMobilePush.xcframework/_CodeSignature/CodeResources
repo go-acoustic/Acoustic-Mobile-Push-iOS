@@ -6,7 +6,7 @@
 	<dict>
 		<key>ios-arm64/AcousticMobilePush.framework/AcousticMobilePush</key>
 		<data>
-		SuL/qHAFt6GCrSN8+TvJdBhDvNw=
+		g+uqMhmoKLfyLQt7u7Xk+oKVADA=
 		</data>
 		<key>ios-arm64/AcousticMobilePush.framework/Headers/AcousticMobilePush.h</key>
 		<data>
@@ -158,7 +158,7 @@
 		</data>
 		<key>ios-arm64/AcousticMobilePush.framework/Info.plist</key>
 		<data>
-		RtHrCvallTeTjiuSmDdHwF76144=
+		i9um7wj8YdMczEaQ7l5cXsfch4k=
 		</data>
 		<key>ios-arm64/AcousticMobilePush.framework/Modules/module.modulemap</key>
 		<data>
@@ -282,7 +282,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/AcousticMobilePush.framework/AcousticMobilePush</key>
 		<data>
-		LNfHNgmguH+nAa8M1GSscQnudB0=
+		TyyAgQ2KISAoBW8WPJ+79WG57Nc=
 		</data>
 		<key>ios-arm64_x86_64-simulator/AcousticMobilePush.framework/Headers/AcousticMobilePush.h</key>
 		<data>
@@ -434,7 +434,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/AcousticMobilePush.framework/Info.plist</key>
 		<data>
-		QRNNe3GsMjXUOGvZIR3QiIc+V1c=
+		G9delIMBW7H7ex9eDwEdHGx6L3M=
 		</data>
 		<key>ios-arm64_x86_64-simulator/AcousticMobilePush.framework/Modules/module.modulemap</key>
 		<data>
@@ -558,7 +558,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/AcousticMobilePush.framework/_CodeSignature/CodeResources</key>
 		<data>
-		tJ5ghOTiPbChoINrj/IMECWKydQ=
+		NBDglbfOWqNj0pf2H8bw79XVaZI=
 		</data>
 	</dict>
 	<key>files2</key>
@@ -567,7 +567,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			y7jMrs54y64cXoouQqS4gk/HgFxrpHlNMHRJhA3VhJo=
+			awfZEJycIoQHtPj4SqGRRELMOt6qwTf3g6+SxijNX7s=
 			</data>
 		</dict>
 		<key>ios-arm64/AcousticMobilePush.framework/Headers/AcousticMobilePush.h</key>
@@ -833,7 +833,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			3Y1UXZ1qxK3bnLg7Kv6EyfMC4N757vrZTTQWfJWWXBQ=
+			k7QB901n+LanjBmpOn9vnfUsw1S8Gvm+GjCofml1bN4=
 			</data>
 		</dict>
 		<key>ios-arm64/AcousticMobilePush.framework/Modules/module.modulemap</key>
@@ -1050,7 +1050,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			nTsL0HG9hYttY+JKWwcZnTXVYu0i0YfNwjggDcMaa8k=
+			JbpGGq3LRz8JaWV9ni2/qTAwiChZ7szZocuUKukYrLY=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/AcousticMobilePush.framework/Headers/AcousticMobilePush.h</key>
@@ -1316,7 +1316,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			N1wfMWfBDhmbOC8EZbUqfjfAMdhmQ6VwFAx33HzCWdM=
+			GzByY3AU+Qfpi6g/hIYWtejG45BdEBU2ih72+OpUm/M=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/AcousticMobilePush.framework/Modules/module.modulemap</key>
@@ -1533,7 +1533,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			uJF+KLlU0kZLMT4eEzO/w70ItKC/QmalqwLFJsMq60Q=
+			TLYmSGmquW3A8txFN+imwwyfv2FWdOZljMYLAHQSa2s=
 			</data>
 		</dict>
 	</dict>
