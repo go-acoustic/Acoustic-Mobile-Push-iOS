@@ -6,7 +6,7 @@
 	<dict>
 		<key>ios-arm64/AcousticMobilePushNotification.framework/AcousticMobilePushNotification</key>
 		<data>
-		z70pO+m0uNozTYgoc3g4qmm4zao=
+		vtkbGTsQrmcVv5MJXh/l2GGF+FM=
 		</data>
 		<key>ios-arm64/AcousticMobilePushNotification.framework/Headers/AcousticMobilePushNotification.h</key>
 		<data>
@@ -18,7 +18,7 @@
 		</data>
 		<key>ios-arm64/AcousticMobilePushNotification.framework/Info.plist</key>
 		<data>
-		qXbMpzrG2whrHuY4cUiRw2i6K3U=
+		mUUUkEUJRDpqtKnUn2dtQ9Y2BMk=
 		</data>
 		<key>ios-arm64/AcousticMobilePushNotification.framework/Modules/module.modulemap</key>
 		<data>
@@ -30,7 +30,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/AcousticMobilePushNotification.framework/AcousticMobilePushNotification</key>
 		<data>
-		cGyYbbOlToTPBYJBMDh7qMNTw2g=
+		FhvyfjCJQjGAjlh4oyKqfz7EL20=
 		</data>
 		<key>ios-arm64_x86_64-simulator/AcousticMobilePushNotification.framework/Headers/AcousticMobilePushNotification.h</key>
 		<data>
@@ -42,7 +42,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/AcousticMobilePushNotification.framework/Info.plist</key>
 		<data>
-		7j929CfIDbFPRJF8asmQ7F0SCYc=
+		gV5YRuack7BHx/v8wZu4m5+KnpU=
 		</data>
 		<key>ios-arm64_x86_64-simulator/AcousticMobilePushNotification.framework/Modules/module.modulemap</key>
 		<data>
@@ -54,7 +54,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/AcousticMobilePushNotification.framework/_CodeSignature/CodeResources</key>
 		<data>
-		MJ8L4a6wN5uhMP54EMgiPGuvJNA=
+		3DHYWED6SxvmXl7xOBCyrZ63wBQ=
 		</data>
 	</dict>
 	<key>files2</key>
@@ -63,7 +63,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			N6lB16Rq5WGIxTLPesvD/l6BcDFW3NOcdaTqezc/E70=
+			Krd1uTwEn0Rme9VF2PB9aSF368hHi9SrK4lpHvDEILI=
 			</data>
 		</dict>
 		<key>ios-arm64/AcousticMobilePushNotification.framework/Headers/AcousticMobilePushNotification.h</key>
@@ -84,7 +84,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			1RqP6zNxJ1EXOrkVyA6W3f8ZHjZJi6PTqicdXv+jBto=
+			rI5vmZxRqLIT0T1mEbvoZLZMWNNiYbBICWfYnGu8nXI=
 			</data>
 		</dict>
 		<key>ios-arm64/AcousticMobilePushNotification.framework/Modules/module.modulemap</key>
@@ -105,7 +105,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			SvHPNojOw6s0JnbuTQxA/miLW2uNMcw5PVxUec7Zj3M=
+			kU2xPVgCx8xVzomt+Fj/G50WRjt1BZDSEIklAm4ui3w=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/AcousticMobilePushNotification.framework/Headers/AcousticMobilePushNotification.h</key>
@@ -126,7 +126,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			qcQA4cQz8rRs7FzIhkUpEHY92v2vamRl+UREeIeyHrE=
+			RSlYhARkTXfAdnNZ3y1xLp346gn8dsnuqnydqrvaI88=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/AcousticMobilePushNotification.framework/Modules/module.modulemap</key>
@@ -147,7 +147,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			PN6+jECwGbGH/nLNUkuF64wQinUsZhRufSq4jCqUkro=
+			8cKEGLtC7sSraPRf7hlr0KxSaHy9W4grs39AUs2eMbc=
 			</data>
 		</dict>
 	</dict>
